@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+# 演练生成的大规模 SQLite 库（每次验收自动重建）
+.drill/
+/tmp/

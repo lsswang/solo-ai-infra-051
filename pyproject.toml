@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "currentflow"
+version = "1.0.0"
+description = "浮标流向环向聚合、单窗修订留底与海区补测排程（本地可重演验收）"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["currentflow"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
